@@ -1,5 +1,14 @@
 # Authentication-Based E-Commerce Dashboard
 
+## Previews
+
+<table>
+  <tr>
+    <td><img src="public/login-screen.png" alt="loading screen page" width="100%"/></td>
+    <td><img src="public/dashboard.png" alt="Teacher login page" width="100%"/></td>
+  </tr>
+</table>
+
 ## Tech Stack
 
 - React 18
