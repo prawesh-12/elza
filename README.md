@@ -1,5 +1,11 @@
 # Authentication-Based E-Commerce Dashboard
 
+## Design inspiration
+
+```bash
+https://dribbble.com/shots/19745617-Clothing-Shop-Landing-Page
+```
+
 ## Previews
 
 <table>
